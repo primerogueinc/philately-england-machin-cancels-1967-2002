@@ -1,0 +1,110 @@
+# SEED DATA - VERIFY BEFORE RELYING ON IT.
+# county is the pre-1974 historic county. postcode_area is modern and may not have
+# existed at the time of an early strike. Correct errors in place as you find them;
+# this file is reference, not evidence. It feeds the autocomplete in add.html only.
+office,hpo,town,county,postcode_area,region
+London EC,London EC,London,London,EC,england
+London WC,London WC,London,London,WC,england
+London N,London N,London,London,N,england
+London NW,London NW,London,London,NW,england
+London SE,London SE,London,London,SE,england
+London SW,London SW,London,London,SW,england
+London W,London W,London,London,W,england
+London E,London E,London,London,E,england
+Manchester,Manchester,Manchester,Lancashire,M,england
+Liverpool,Liverpool,Liverpool,Lancashire,L,england
+Bolton,Bolton,Bolton,Lancashire,BL,england
+Oldham,Oldham,Oldham,Lancashire,OL,england
+Wigan,Wigan,Wigan,Lancashire,WN,england
+Warrington,Warrington,Warrington,Lancashire,WA,england
+Blackpool,Blackpool,Blackpool,Lancashire,FY,england
+Blackburn,Blackburn,Blackburn,Lancashire,BB,england
+Preston,Preston,Preston,Lancashire,PR,england
+Lancaster,Lancaster,Lancaster,Lancashire,LA,england
+Kendal,Lancaster,Kendal,Westmorland,LA,england
+Carlisle,Carlisle,Carlisle,Cumberland,CA,england
+Birmingham,Birmingham,Birmingham,Warwickshire,B,england
+Coventry,Coventry,Coventry,Warwickshire,CV,england
+Wolverhampton,Wolverhampton,Wolverhampton,Staffordshire,WV,england
+Walsall,Walsall,Walsall,Staffordshire,WS,england
+Stoke-on-Trent,Stoke-on-Trent,Stoke-on-Trent,Staffordshire,ST,england
+Dudley,Dudley,Dudley,Worcestershire,DY,england
+Worcester,Worcester,Worcester,Worcestershire,WR,england
+Hereford,Hereford,Hereford,Herefordshire,HR,england
+Shrewsbury,Shrewsbury,Shrewsbury,Shropshire,SY,england
+Telford,Telford,Telford,Shropshire,TF,england
+Chester,Chester,Chester,Cheshire,CH,england
+Stockport,Stockport,Stockport,Cheshire,SK,england
+Crewe,Crewe,Crewe,Cheshire,CW,england
+Leeds,Leeds,Leeds,Yorkshire (West Riding),LS,england
+Bradford,Bradford,Bradford,Yorkshire (West Riding),BD,england
+Huddersfield,Huddersfield,Huddersfield,Yorkshire (West Riding),HD,england
+Halifax,Halifax,Halifax,Yorkshire (West Riding),HX,england
+Wakefield,Wakefield,Wakefield,Yorkshire (West Riding),WF,england
+Sheffield,Sheffield,Sheffield,Yorkshire (West Riding),S,england
+Barnsley,Sheffield,Barnsley,Yorkshire (West Riding),S,england
+Doncaster,Doncaster,Doncaster,Yorkshire (West Riding),DN,england
+York,York,York,Yorkshire (North Riding),YO,england
+Middlesbrough,Middlesbrough,Middlesbrough,Yorkshire (North Riding),TS,england
+Hull,Hull,Kingston upon Hull,Yorkshire (East Riding),HU,england
+Newcastle upon Tyne,Newcastle upon Tyne,Newcastle upon Tyne,Northumberland,NE,england
+Sunderland,Sunderland,Sunderland,County Durham,SR,england
+Durham,Durham,Durham,County Durham,DH,england
+Darlington,Darlington,Darlington,County Durham,DL,england
+Nottingham,Nottingham,Nottingham,Nottinghamshire,NG,england
+Derby,Derby,Derby,Derbyshire,DE,england
+Leicester,Leicester,Leicester,Leicestershire,LE,england
+Lincoln,Lincoln,Lincoln,Lincolnshire,LN,england
+Northampton,Northampton,Northampton,Northamptonshire,NN,england
+Peterborough,Peterborough,Peterborough,Soke of Peterborough,PE,england
+Norwich,Norwich,Norwich,Norfolk,NR,england
+Ipswich,Ipswich,Ipswich,Suffolk,IP,england
+Cambridge,Cambridge,Cambridge,Cambridgeshire,CB,england
+Colchester,Colchester,Colchester,Essex,CO,england
+Chelmsford,Chelmsford,Chelmsford,Essex,CM,england
+Southend-on-Sea,Southend-on-Sea,Southend-on-Sea,Essex,SS,england
+Romford,Romford,Romford,Essex,RM,england
+Ilford,Ilford,Ilford,Essex,IG,england
+St Albans,St Albans,St Albans,Hertfordshire,AL,england
+Watford,Watford,Watford,Hertfordshire,WD,england
+Hemel Hempstead,Hemel Hempstead,Hemel Hempstead,Hertfordshire,HP,england
+Stevenage,Stevenage,Stevenage,Hertfordshire,SG,england
+Luton,Luton,Luton,Bedfordshire,LU,england
+Bedford,Bedford,Bedford,Bedfordshire,MK,england
+Milton Keynes,Milton Keynes,Milton Keynes,Buckinghamshire,MK,england
+Slough,Slough,Slough,Buckinghamshire,SL,england
+Reading,Reading,Reading,Berkshire,RG,england
+Oxford,Oxford,Oxford,Oxfordshire,OX,england
+Harrow,Harrow,Harrow,Middlesex,HA,england
+Enfield,Enfield,Enfield,Middlesex,EN,england
+Twickenham,Twickenham,Twickenham,Middlesex,TW,england
+Uxbridge,Uxbridge,Uxbridge,Middlesex,UB,england
+Croydon,Croydon,Croydon,Surrey,CR,england
+Kingston upon Thames,Kingston upon Thames,Kingston upon Thames,Surrey,KT,england
+Sutton,Sutton,Sutton,Surrey,SM,england
+Guildford,Guildford,Guildford,Surrey,GU,england
+Redhill,Redhill,Redhill,Surrey,RH,england
+Bromley,Bromley,Bromley,Kent,BR,england
+Dartford,Dartford,Dartford,Kent,DA,england
+Maidstone,Maidstone,Maidstone,Kent,ME,england
+Tonbridge,Tonbridge,Tonbridge,Kent,TN,england
+Canterbury,Canterbury,Canterbury,Kent,CT,england
+Brighton,Brighton,Brighton,Sussex,BN,england
+Southampton,Southampton,Southampton,Hampshire,SO,england
+Portsmouth,Portsmouth,Portsmouth,Hampshire,PO,england
+Bournemouth,Bournemouth,Bournemouth,Hampshire,BH,england
+Newport,Newport,Newport,Isle of Wight,PO,england
+Dorchester,Dorchester,Dorchester,Dorset,DT,england
+Salisbury,Salisbury,Salisbury,Wiltshire,SP,england
+Swindon,Swindon,Swindon,Wiltshire,SN,england
+Bristol,Bristol,Bristol,Gloucestershire,BS,england
+Gloucester,Gloucester,Gloucester,Gloucestershire,GL,england
+Bath,Bath,Bath,Somerset,BA,england
+Taunton,Taunton,Taunton,Somerset,TA,england
+Exeter,Exeter,Exeter,Devon,EX,england
+Torquay,Torquay,Torquay,Devon,TQ,england
+Plymouth,Plymouth,Plymouth,Devon,PL,england
+Truro,Truro,Truro,Cornwall,TR,england
+Isles of Scilly,Truro,St Mary's,Cornwall,TR,england
+Oakham,Leicester,Oakham,Rutland,LE,england
+Huntingdon,Huntingdon,Huntingdon,Huntingdonshire,PE,england

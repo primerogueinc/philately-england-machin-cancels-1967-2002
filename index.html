@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machin Cancels — England 1967–2002</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Machin Cancels</h1>
+    <span class="sub">England &middot; 1967&ndash;2002</span>
+  </div>
+  <nav id="tabs">
+    <button data-view="ledger" class="active">Ledger</button>
+    <button data-view="geography">Geography</button>
+    <button data-view="triage">Triage</button>
+  </nav>
+  <a class="addlink" href="add.html">+ Entry helper</a>
+</header>
+
+<div id="stats" class="stats"></div>
+
+<main>
+  <section id="view-ledger" class="view">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search everything &mdash; office, slogan, notes, date, id&hellip;" autocomplete="off">
+      <div id="facets" class="facets"></div>
+      <div class="controlrow">
+        <label>Sort
+          <select id="sort">
+            <option value="id">ID</option>
+            <option value="date_iso">Date on strike</option>
+            <option value="county">County</option>
+            <option value="office">Office</option>
+            <option value="tier_eff">Tier</option>
+            <option value="strike">Strike quality</option>
+            <option value="location">Location</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="desc"> Descending</label>
+        <button id="reset" class="ghost">Reset filters</button>
+        <span id="count" class="count"></span>
+      </div>
+    </div>
+    <div id="table-wrap"></div>
+  </section>
+
+  <section id="view-geography" class="view hidden"></section>
+  <section id="view-triage" class="view hidden"></section>
+</main>
+
+<aside id="detail" class="detail hidden">
+  <button id="detail-close" aria-label="Close">&times;</button>
+  <div id="detail-body"></div>
+</aside>
+<div id="scrim" class="scrim hidden"></div>
+
+<footer>
+  <span id="status">Loading&hellip;</span>
+  <span class="muted">Tiers are computed from the rules in SIGNIFICANCE.md. A manual <code>tier</code> in the ledger overrides them. Nothing here is an appraisal.</span>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

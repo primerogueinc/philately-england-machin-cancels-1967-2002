@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entry helper — Machin Cancels</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  main{max-width:960px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px}
+  .f{display:flex; flex-direction:column; gap:4px}
+  .f label{font-size:11px; text-transform:uppercase; letter-spacing:.5px; color:var(--mute)}
+  .f input,.f select,.f textarea{
+    background:var(--panel2); color:var(--ink); border:1px solid var(--line);
+    border-radius:4px; padding:7px 8px; font-size:13px; font-family:inherit;
+  }
+  .f input:focus,.f select:focus,.f textarea:focus{outline:none; border-color:var(--accent)}
+  .f .hint{font-size:11px; color:var(--mute); text-transform:none; letter-spacing:0}
+  .f.raw input, .f.code input{font-family:ui-monospace,monospace}
+  fieldset{border:1px solid var(--line); border-radius:5px; padding:14px; margin:0 0 16px}
+  legend{font-size:11px; text-transform:uppercase; letter-spacing:.6px; color:var(--mute); padding:0 6px}
+  #out{width:100%; min-height:90px; background:#0e0f11; color:#cfe3ea; border:1px solid var(--line);
+       border-radius:4px; padding:10px; font-family:ui-monospace,monospace; font-size:12px}
+  .actions{display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-top:10px}
+  button.go{background:var(--t1); color:#0d0e10; border:none; padding:8px 16px; border-radius:4px; font-weight:650; cursor:pointer}
+  #warn{margin:14px 0}
+  #warn div{padding:7px 11px; border-left:3px solid var(--t1); background:var(--panel2); margin-bottom:5px; font-size:12.5px}
+  #warn div.warn{border-left-color:var(--t2)}
+  #warn div.hard{border-left-color:var(--t3)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Entry helper</h1><span class="sub">builds one CSV line</span></div>
+  <a class="addlink" href="index.html" style="margin-left:auto">&larr; Back to ledger</a>
+</header>
+
+<main>
+  <p class="muted" style="font-size:13px">Fill what you can see. <strong>Leave a resolved field blank rather than guessing</strong> &mdash; blank is queryable, a wrong guess is not. Copy the line at the bottom and append it to <code>data/cancels.csv</code>.</p>
+
+  <form id="f">
+    <fieldset><legend>Identity</legend><div class="grid">
+      <div class="f code"><label>id</label><input name="id" placeholder="MC-00001" required><span class="hint">5 digits, sequential, never reused</span></div>
+      <div class="f"><label>entered</label><input name="entered" type="date"></div>
+      <div class="f code"><label>location</label><input name="location" placeholder="ENG-LAN-M-01"><span class="hint">Suggested from county + area; override freely</span></div>
+    </div></fieldset>
+
+    <fieldset><legend>Stamp</legend><div class="grid">
+      <div class="f"><label>denom</label><input name="denom" placeholder="4d / 2½p / 26p" required><span class="hint">Keep the d / p suffix exact &mdash; the rules key off it</span></div>
+      <div class="f"><label>colour</label><input name="colour"></div>
+      <div class="f"><label>sg</label><input name="sg" placeholder="SG 731"></div>
+      <div class="f"><label>format</label><select name="format"><option>off-paper</option><option>on-piece</option><option>on-cover</option><option>mint</option></select></div>
+    </div></fieldset>
+
+    <fieldset><legend>As read &mdash; verbatim, use [] for gaps</legend><div class="grid">
+      <div class="f raw"><label>office_text</label><input name="office_text" placeholder="[]ANCHEST[]" required></div>
+      <div class="f raw"><label>date_text</label><input name="date_text" placeholder="17 JAN 68" required></div>
+      <div class="f raw"><label>time_text</label><input name="time_text" placeholder="6-PM"></div>
+    </div></fieldset>
+
+    <fieldset><legend>Resolved &mdash; blank beats a guess</legend><div class="grid">
+      <div class="f"><label>office</label><input name="office" list="offices"></div>
+      <div class="f"><label>hpo</label><input name="hpo"></div>
+      <div class="f"><label>town</label><input name="town"></div>
+      <div class="f"><label>county</label><input name="county" list="counties" placeholder="Lancashire"><span class="hint">Pre-1974 historic county</span></div>
+      <div class="f"><label>postcode_area</label><input name="postcode_area" placeholder="M"></div>
+      <div class="f"><label>region</label><select name="region">
+        <option>england</option><option>unknown</option><option>scotland</option><option>wales</option>
+        <option>northern-ireland</option><option>channel-islands</option><option>isle-of-man</option>
+        <option>bfpo</option><option>ship</option></select></div>
+      <div class="f code"><label>date_iso</label><input name="date_iso" placeholder="1968-01-17 / 1968-01 / 1968"><span class="hint">Truncate to what you can establish</span></div>
+      <div class="f"><label>lat</label><input name="lat"></div>
+      <div class="f"><label>lon</label><input name="lon"></div>
+    </div><datalist id="offices"></datalist><datalist id="counties"></datalist></fieldset>
+
+    <fieldset><legend>Cancel</legend><div class="grid">
+      <div class="f"><label>cancel_type</label><select name="cancel_type">
+        <option>cds-single</option><option>cds-double</option><option>skeleton</option><option>rubber</option>
+        <option>counter</option><option>machine-wavy</option><option>machine-slogan</option><option>machine-pictorial</option>
+        <option>parcel</option><option>registered</option><option>fdi</option><option>philatelic</option>
+        <option>tpo</option><option>paquebot</option><option>fpo-bfpo</option><option>air</option>
+        <option>pen</option><option>cto</option><option>instructional</option>
+        <option selected>handstamp-unknown</option><option>none</option></select></div>
+      <div class="f"><label>cancel_subtype</label><input name="cancel_subtype"></div>
+      <div class="f"><label>slogan</label><input name="slogan" placeholder="verbatim, lines joined with /"></div>
+      <div class="f"><label>machine_id</label><input name="machine_id"></div>
+      <div class="f"><label>diameter_mm</label><input name="diameter_mm" type="number" step="0.5"></div>
+    </div></fieldset>
+
+    <fieldset><legend>Condition &amp; rank</legend><div class="grid">
+      <div class="f"><label>strike</label><select name="strike">
+        <option value="1">1 — smeared / illegible</option><option value="2">2 — poor</option>
+        <option value="3" selected>3 — clear but clipped</option><option value="4">4 — good</option>
+        <option value="5">5 — full, crisp, centred</option></select></div>
+      <div class="f"><label>legibility</label><select name="legibility">
+        <option>full</option><option selected>partial</option><option>fragment</option></select></div>
+      <div class="f"><label>tier (override)</label><select name="tier">
+        <option value="">— let the rules decide —</option><option value="0">0 routine</option>
+        <option value="1">1 notable</option><option value="2">2 significant</option>
+        <option value="3">3 exceptional / verify</option></select></div>
+      <div class="f"><label>flags (manual)</label><input name="flags" placeholder="small-office;die-error"><span class="hint">Semicolon-separated. Rule flags are automatic.</span></div>
+      <div class="f"><label>photo</label><input name="photo" placeholder="images/MC-00001.jpg"></div>
+    </div></fieldset>
+
+    <fieldset><legend>Notes</legend>
+      <div class="f"><textarea name="notes" rows="3"></textarea></div>
+    </fieldset>
+  </form>
+
+  <div id="warn"></div>
+
+  <h2 style="font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute)">CSV line</h2>
+  <textarea id="out" readonly></textarea>
+  <div class="actions">
+    <button class="go" id="copy" type="button">Copy line</button>
+    <button class="ghost" id="next" type="button">Clear &amp; bump id</button>
+    <span id="copied" class="muted"></span>
+  </div>
+  <p class="muted" style="font-size:12px">Pencil mark on the item is the five digits alone &mdash; 2B, chisel tip, back of the piece, corner away from the stamp. Tier 2&ndash;3 and covers: the holder, never the item. See PHYSICAL-SORTING.md &sect;6.</p>
+</main>
+
+<script>
+var COLUMNS = ['id','entered','denom','colour','sg','format','office_text','office','hpo',
+  'town','county','postcode_area','region','lat','lon','date_text','date_iso','time_text',
+  'cancel_type','cancel_subtype','slogan','machine_id','diameter_mm','strike','legibility',
+  'tier','flags','location','photo','notes'];
+
+var REGION_CODE = { england:'ENG', scotland:'SCT', wales:'WLS', 'northern-ireland':'NIR',
+  'channel-islands':'CHI', 'isle-of-man':'IOM', bfpo:'BFP', ship:'SHP', unknown:'UNK' };
+
+var COUNTY_CODE = {};
+var countyList = [];
+
+var f = document.getElementById('f');
+var out = document.getElementById('out');
+var locationTouched = false;
+
+document.getElementsByName('location')[0].addEventListener('input', function () { locationTouched = true; });
+
+function q(v) {
+  v = (v === null || v === undefined) ? '' : String(v);
+  return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+}
+
+function values() {
+  var o = {};
+  COLUMNS.forEach(function (c) {
+    var n = f.elements[c];
+    o[c] = n ? String(n.value || '').trim() : '';
+  });
+  return o;
+}
+
+function suggestLocation(v) {
+  if (locationTouched) return;
+  if (v.region === 'unknown' || !v.county) {
+    if (!v.office && v.region === 'unknown') f.elements['location'].value = 'UNK-01';
+    return;
+  }
+  var reg = REGION_CODE[v.region] || 'ENG';
+  var cty = COUNTY_CODE[v.county.toLowerCase()];
+  if (!cty) return;
+  var area = v.postcode_area.toUpperCase();
+  f.elements['location'].value = reg + '-' + cty + '-' + (area || '??') + '-01';
+}
+
+function checks(v) {
+  var w = [];
+  var onPaper = (v.format === 'on-piece' || v.format === 'on-cover');
+
+  if (!onPaper && ['skeleton','tpo','paquebot','fpo-bfpo','instructional','registered'].indexOf(v.cancel_type) !== -1)
+    w.push(['hard', 'This cancel type usually runs off the stamp onto the envelope. Do not soak it — cut it on piece, at least 5 mm all round, and set format to on-piece.']);
+
+  if (/^£/.test(v.denom) && v.format === 'off-paper')
+    w.push(['hard', 'High-value Machin off paper. A genuine dated commercial strike on a high value is scarce and the context is on the envelope. Keep these on piece.']);
+
+  if (v.date_iso && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(v.date_iso))
+    w.push(['hard', 'date_iso must be YYYY, YYYY-MM or YYYY-MM-DD.']);
+
+  if (v.date_iso.length === 10 && v.date_iso >= '1971-01-20' && v.date_iso <= '1971-03-07')
+    w.push(['warn', 'Inside the 1971 postal strike window — tier 2 automatically. Photograph it, and do not pencil the item.']);
+
+  if (/d\s*$/i.test(v.denom) && v.date_iso.length === 10 && v.date_iso > '1971-08-31')
+    w.push(['warn', 'Pre-decimal value with a post-August-1971 date. Re-read the date, then decide which it is: misread, or genuine late use.']);
+
+  if (v.cancel_type === 'skeleton')
+    w.push(['warn', 'Skeleton datestamp — short-lived by construction, always significant. Photograph before filing, and file it as SIG-' + (v.id.replace(/^\D+/, '') || 'xxxxx') + '.']);
+
+  if (v.strike === '5' && v.legibility === 'full')
+    w.push(['', 'Socked on the nose. Upgrades the item regardless of how common the office is.']);
+
+  if (v.office && !v.county)
+    w.push(['', 'Office identified but county blank — it will sit in the unknown binder and show up in Triage until you fill it.']);
+
+  if (v.slogan && v.cancel_type.indexOf('machine') !== 0)
+    w.push(['', 'Slogan text present but cancel_type is ' + (v.cancel_type || 'blank') + '. Slogans come from machine dies.']);
+
+  if (v.postcode_area && !/^[A-Za-z]{1,2}$/.test(v.postcode_area))
+    w.push(['hard', 'postcode_area is letters only, no district digits — M, not M14.']);
+
+  var yr = v.date_iso.slice(0, 4);
+  if (/^\d{4}$/.test(yr) && (+yr < 1967 || +yr > 2002))
+    w.push(['warn', 'Date ' + yr + ' is outside the 1967–2002 scope. Log it anyway, but check the reading.']);
+
+  return w;
+}
+
+function update() {
+  var v = values();
+  suggestLocation(v);
+  v = values();
+  out.value = COLUMNS.map(function (c) { return q(v[c]); }).join(',');
+  var host = document.getElementById('warn');
+  host.innerHTML = '';
+  checks(v).forEach(function (pair) {
+    var d = document.createElement('div');
+    if (pair[0]) d.className = pair[0];
+    d.textContent = pair[1];
+    host.appendChild(d);
+  });
+}
+
+f.addEventListener('input', update);
+f.addEventListener('change', update);
+
+document.getElementById('copy').addEventListener('click', function () {
+  out.select();
+  var done = function (msg) {
+    document.getElementById('copied').textContent = msg;
+    setTimeout(function () { document.getElementById('copied').textContent = ''; }, 1800);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(out.value).then(function () { done('Copied.'); }, function () { done('Press Ctrl/Cmd-C.'); });
+  } else {
+    done('Press Ctrl/Cmd-C.');
+  }
+});
+
+document.getElementById('next').addEventListener('click', function () {
+  var id = f.elements['id'].value.trim();
+  var m = /^(.*?)(\d+)$/.exec(id);
+  var keep = {
+    county: f.elements['county'].value, hpo: f.elements['hpo'].value,
+    region: f.elements['region'].value, location: f.elements['location'].value,
+    postcode_area: f.elements['postcode_area'].value, entered: f.elements['entered'].value
+  };
+  f.reset();
+  Object.keys(keep).forEach(function (k) { if (keep[k]) f.elements[k].value = keep[k]; });
+  if (m) f.elements['id'].value = m[1] + String(+m[2] + 1).padStart(m[2].length, '0');
+  f.elements['office_text'].focus();
+  update();
+});
+
+f.elements['entered'].value = new Date().toISOString().slice(0, 10);
+
+fetch('data/offices.csv').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+  var dl = document.getElementById('offices');
+  t.split('\n').forEach(function (line) {
+    if (!line || line.charAt(0) === '#') return;
+    var name = line.split(',')[0].trim();
+    if (name && name !== 'office') dl.appendChild(new Option(name));
+  });
+}).catch(function () {});
+
+fetch('data/counties.csv').then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+  var dl = document.getElementById('counties');
+  t.split('\n').forEach(function (line) {
+    if (!line || line.charAt(0) === '#') return;
+    var parts = line.split(',');
+    var code = (parts[0] || '').trim(), county = (parts[1] || '').trim();
+    if (!code || code === 'code' || !county) return;
+    COUNTY_CODE[county.toLowerCase()] = code;
+    countyList.push(county);
+    dl.appendChild(new Option(county));
+  });
+  update();
+}).catch(function () {});
+
+update();
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+# Chapman codes for the historic (pre-1974) English counties, used as segment 2
+# of the location code. See PHYSICAL-SORTING.md 5.2 for the two deliberate
+# departures from Chapman (LDN, and the folding of Soke of Peterborough and the
+# Isles of Scilly).
+code,county
+BDF,Bedfordshire
+BRK,Berkshire
+BKM,Buckinghamshire
+CAM,Cambridgeshire
+CHS,Cheshire
+CON,Cornwall
+CUL,Cumberland
+DBY,Derbyshire
+DEV,Devon
+DOR,Dorset
+DUR,County Durham
+ERY,Yorkshire (East Riding)
+ESS,Essex
+GLS,Gloucestershire
+HAM,Hampshire
+HEF,Herefordshire
+HRT,Hertfordshire
+HUN,Huntingdonshire
+IOW,Isle of Wight
+KEN,Kent
+LAN,Lancashire
+LDN,London (postal districts)
+LEI,Leicestershire
+LIN,Lincolnshire
+MDX,Middlesex
+NBL,Northumberland
+NFK,Norfolk
+NRY,Yorkshire (North Riding)
+NTH,Northamptonshire
+NTT,Nottinghamshire
+OXF,Oxfordshire
+RUT,Rutland
+SAL,Shropshire
+SFK,Suffolk
+SOM,Somerset
+SRY,Surrey
+SSX,Sussex
+STS,Staffordshire
+WAR,Warwickshire
+WES,Westmorland
+WIL,Wiltshire
+WOR,Worcestershire
+WRY,Yorkshire (West Riding)
