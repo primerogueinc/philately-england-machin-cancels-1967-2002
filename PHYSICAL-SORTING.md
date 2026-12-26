@@ -101,7 +101,7 @@ Station 4 assumes stockcards, binders and a card box you may not have yet. Until
 2. **White and manila envelope paper.** Acidic too, but far less aggressive. Safe in bulk together.
 3. **Anything already logged.** An item with an id has a ledger row pointing at it. Lose track of which object that row describes and the row becomes fiction. Logged items stay findable, and tier 2+ items get their own envelope each.
 
-Interleaving with acid-free card between kraft and anything else buys you time if you are short of envelopes. It is a stopgap, not a fix.
+Interleaving with acid-free card between kraft and anything else is standing practice, not a stopgap — nothing is coming off paper, so the kraft is never going away.
 
 **Pencil the glassine, not just the contents.** Source, date, and the id range if logged. A labelled envelope keeps provenance for free; an unlabelled one destroys it the moment two get stacked.
 
