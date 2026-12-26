@@ -49,9 +49,17 @@ Three views:
 
 ## Scope
 
-England, 1967–2002. The 1967 start is Machin's introduction (5 June 1967, pre-decimal); 2002 is the cut-off chosen for this collection.
+**Machin definitives only.** Not machine cancels — a Machin is the stamp design (Arnold Machin's profile, introduced 5 June 1967), a machine cancel is a method of application. This repo catalogues cancels *on Machins*, by whatever method applied: handstamps, machine dies, skeletons, manuscript. A machine cancel is one `cancel_type` among twenty here, not the subject.
 
-Out-of-scope strikes still get logged if they turn up in the same lot — Scotland, Wales, Northern Ireland, Channel Islands, Isle of Man, BFPO, ship mail — tagged by `region` so they can be filtered out or pulled as their own group. A GB Machin cancelled in the Channel Islands or Isle of Man after those administrations went independent is itself an anomaly worth flagging, not a filing error.
+England, 1967–2002. The 1967 start is the Machin's introduction, pre-decimal; 2002 is the cut-off chosen for this collection.
+
+### Two kinds of out-of-scope, handled differently
+
+**Out-of-area strikes still get logged.** Scotland, Wales, Northern Ireland, Channel Islands, Isle of Man, BFPO, ship mail — if a Machin turns up cancelled there, it goes in the ledger tagged by `region`, so it can be filtered out of the England counts or pulled as its own group. A GB Machin cancelled in the Channel Islands or Isle of Man after those administrations went independent is itself an anomaly worth flagging, not a filing error.
+
+**Out-of-series stamps do not.** A commemorative, a regional, a Wilding, a pre-1967 definitive — these are not Machins, and they do not go in `data/cancels.csv` whatever is struck on them. The ledger stays one series, because the moment it holds two the denomination field stops meaning one thing and the pre-decimal date rules start firing on stamps they were never written for.
+
+That is a cataloguing rule, not a throw-it-away rule. A superb skeleton or a 1971 strike-window date on a commemorative is still a superb cancel. Park those physically in a labelled holding box — not in the county binders, not in the `SIG-` card box — with the strike photographed and the box noted by source and date, exactly as an intake tray is. They are logged when they get their own repo and their own series prefix; the id scheme already anticipates that (`WC-`, `RG-`, and so on). Until then the holding box is their ledger, so keep it small and keep it labelled.
 
 ## Caveat
 
