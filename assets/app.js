@@ -9,7 +9,7 @@ var DATA_URL = 'data/cancels.csv';
 var COLUMNS = ['id','entered','denom','colour','sg','format','office_text','office','hpo',
   'town','county','postcode_area','region','lat','lon','date_text','date_iso','time_text',
   'cancel_type','cancel_subtype','slogan','machine_id','diameter_mm','strike','legibility',
-  'tier','flags','location','photo','notes'];
+  'tier','flags','location','photo','xref','notes'];
 
 /* ---------- CSV ---------- */
 
@@ -105,7 +105,7 @@ var RULES = [
   { id: 'pen',            tier: 1, test: function (r) { return r.cancel_type === 'pen'; }},
   { id: 'offshore-admin', tier: 2, test: function (r) { return r.region === 'channel-islands' || r.region === 'isle-of-man'; }},
   { id: 'forces-or-ship', tier: 2, test: function (r) { return r.region === 'bfpo' || r.region === 'ship'; }},
-  { id: 'out-of-scope',   tier: 0, test: function (r) { return r.region && r.region !== 'england' && r.region !== 'unknown'; }},
+  { id: 'outside-england', tier: 0, test: function (r) { return r.region && r.region !== 'england' && r.region !== 'unknown'; }},
   { id: 'sotn',           tier: 1, test: function (r) { return String(r.strike) === '5' && r.legibility === 'full'; }},
   { id: 'slogan',         tier: 1, test: function (r) { return String(r.slogan || '') !== ''; }}
 ];
@@ -430,7 +430,7 @@ function openDetail(r) {
    ['Stamp', ['denom', 'colour', 'sg', 'format']],
    ['Cancel', ['cancel_type', 'cancel_subtype', 'slogan', 'machine_id', 'diameter_mm']],
    ['Condition', ['strike', 'legibility']],
-   ['Housekeeping', ['location', 'entered', 'photo', 'notes']]
+   ['Housekeeping', ['location', 'entered', 'photo', 'xref', 'notes']]
   ].forEach(function (g) {
     var s = el('div', 'sect');
     s.appendChild(el('h3', null, g[0]));

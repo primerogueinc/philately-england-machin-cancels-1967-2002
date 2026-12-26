@@ -1,48 +1,117 @@
-# Chapman codes for the historic (pre-1974) English counties, used as segment 2
-# of the location code. See PHYSICAL-SORTING.md 5.2 for the two deliberate
-# departures from Chapman (LDN, and the folding of Soke of Peterborough and the
-# Isles of Scilly).
-code,county
-BDF,Bedfordshire
-BRK,Berkshire
-BKM,Buckinghamshire
-CAM,Cambridgeshire
-CHS,Cheshire
-CON,Cornwall
-CUL,Cumberland
-DBY,Derbyshire
-DEV,Devon
-DOR,Dorset
-DUR,County Durham
-ERY,Yorkshire (East Riding)
-ESS,Essex
-GLS,Gloucestershire
-HAM,Hampshire
-HEF,Herefordshire
-HRT,Hertfordshire
-HUN,Huntingdonshire
-IOW,Isle of Wight
-KEN,Kent
-LAN,Lancashire
-LDN,London (postal districts)
-LEI,Leicestershire
-LIN,Lincolnshire
-MDX,Middlesex
-NBL,Northumberland
-NFK,Norfolk
-NRY,Yorkshire (North Riding)
-NTH,Northamptonshire
-NTT,Nottinghamshire
-OXF,Oxfordshire
-RUT,Rutland
-SAL,Shropshire
-SFK,Suffolk
-SOM,Somerset
-SRY,Surrey
-SSX,Sussex
-STS,Staffordshire
-WAR,Warwickshire
-WES,Westmorland
-WIL,Wiltshire
-WOR,Worcestershire
-WRY,Yorkshire (West Riding)
+# Chapman codes for the historic (pre-1974) counties of Great Britain and the
+# six counties of Northern Ireland, used as segment 2 of the location code.
+# Chapman codes are the established standard abbreviations used throughout
+# genealogy and local-history work; borrowing them means the filing matches
+# reference literature with no translation step.
+#
+# Four deliberate departures from Chapman, all flagged in PHYSICAL-SORTING.md 5.2:
+#   LDN  the eight London postal districts (Chapman's LND is the City of London
+#        only; the postal districts cut across London, Middlesex, Surrey, Kent
+#        and Essex, so they cannot sit under any one Chapman county)
+#   JSY GSY ALD SRK  the Channel Islands individually (Chapman has one code for
+#        the islands collectively, which is no use as a divider)
+# Soke of Peterborough folds into NTH and the Isles of Scilly into CON; Chapman
+# has no code for either, and the distinction survives in the ledger county field.
+#
+# BFPO and ship mail have no county and use the two-segment forms BFP-NN / SHP-NN.
+code,county,nation
+BDF,Bedfordshire,england
+BKM,Buckinghamshire,england
+BRK,Berkshire,england
+CAM,Cambridgeshire,england
+CHS,Cheshire,england
+CON,Cornwall,england
+CUL,Cumberland,england
+DBY,Derbyshire,england
+DEV,Devon,england
+DOR,Dorset,england
+DUR,County Durham,england
+ERY,Yorkshire (East Riding),england
+ESS,Essex,england
+GLS,Gloucestershire,england
+HAM,Hampshire,england
+HEF,Herefordshire,england
+HRT,Hertfordshire,england
+HUN,Huntingdonshire,england
+IOW,Isle of Wight,england
+KEN,Kent,england
+LAN,Lancashire,england
+LDN,London (postal districts),england
+LEI,Leicestershire,england
+LIN,Lincolnshire,england
+MDX,Middlesex,england
+NBL,Northumberland,england
+NFK,Norfolk,england
+NRY,Yorkshire (North Riding),england
+NTH,Northamptonshire,england
+NTT,Nottinghamshire,england
+OXF,Oxfordshire,england
+RUT,Rutland,england
+SAL,Shropshire,england
+SFK,Suffolk,england
+SOM,Somerset,england
+SRY,Surrey,england
+SSX,Sussex,england
+STS,Staffordshire,england
+WAR,Warwickshire,england
+WES,Westmorland,england
+WIL,Wiltshire,england
+WOR,Worcestershire,england
+WRY,Yorkshire (West Riding),england
+AGY,Anglesey,wales
+BRE,Breconshire,wales
+CAE,Caernarvonshire,wales
+CGN,Cardiganshire,wales
+CMN,Carmarthenshire,wales
+DEN,Denbighshire,wales
+FLN,Flintshire,wales
+GLA,Glamorgan,wales
+MER,Merionethshire,wales
+MGY,Montgomeryshire,wales
+MON,Monmouthshire,wales
+PEM,Pembrokeshire,wales
+RAD,Radnorshire,wales
+ABD,Aberdeenshire,scotland
+ANS,Angus,scotland
+ARL,Argyllshire,scotland
+AYR,Ayrshire,scotland
+BAN,Banffshire,scotland
+BEW,Berwickshire,scotland
+BUT,Bute,scotland
+CAI,Caithness,scotland
+CLK,Clackmannanshire,scotland
+DFS,Dumfriesshire,scotland
+DNB,Dunbartonshire,scotland
+ELN,East Lothian,scotland
+FIF,Fife,scotland
+INV,Inverness-shire,scotland
+KCD,Kincardineshire,scotland
+KKD,Kirkcudbrightshire,scotland
+KRS,Kinross-shire,scotland
+LKS,Lanarkshire,scotland
+MLN,Midlothian,scotland
+MOR,Morayshire,scotland
+NAI,Nairnshire,scotland
+OKI,Orkney,scotland
+PEE,Peeblesshire,scotland
+PER,Perthshire,scotland
+RFW,Renfrewshire,scotland
+ROC,Ross and Cromarty,scotland
+ROX,Roxburghshire,scotland
+SEL,Selkirkshire,scotland
+SHI,Shetland,scotland
+STI,Stirlingshire,scotland
+SUT,Sutherland,scotland
+WIG,Wigtownshire,scotland
+WLN,West Lothian,scotland
+ANT,Antrim,northern-ireland
+ARM,Armagh,northern-ireland
+DOW,Down,northern-ireland
+FER,Fermanagh,northern-ireland
+LDY,Londonderry,northern-ireland
+TYR,Tyrone,northern-ireland
+ALD,Alderney,islands
+GSY,Guernsey,islands
+IOM,Isle of Man,islands
+JSY,Jersey,islands
+SRK,Sark,islands

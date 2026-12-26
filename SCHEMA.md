@@ -6,7 +6,7 @@ An "item" is normally one stamp bearing one strike. Exceptions:
 
 - One stamp with **two strikes** (re-cancelled, or a slogan die plus a later handstamp) → two rows, same `location`, cross-reference in `notes`.
 - A **multiple** (pair, strip, block) under one strike → one row, note the multiple in `notes`.
-- A **piece or cover** carrying several stamps and one strike → one row, `format` = `on-piece`/`on-cover`.
+- A **piece or cover** carrying several stamps and one strike → one row, `format` = `on-piece`/`on-cover`. For a mixed franking, join the denominations with `+` in descending value order — `10p+2p+½p` — and put the total in `notes`. Flag it `mixed-franking`. The total is the point: a franking adds up to a rate, and the rate is datable evidence the single stamps do not carry on their own.
 
 ## Fields
 
@@ -56,7 +56,7 @@ Your interpretation. **Blank beats a guess.** A blank field shows up in Triage a
 | Field | Required | Format | Notes |
 |---|---|---|---|
 | `cancel_type` | yes | vocab | See `data/vocab.csv`. `handstamp-unknown` when you can see it's a handstamp but not which. |
-| `cancel_subtype` | no | free text | Dimensions, bridge/arc style, counter number, die letter. |
+| `cancel_subtype` | no | free text | Bridge/arc style, counter number, and **any code at the base of the strike** — a letter, number or symbol identifying which die or counter at that office struck it. Record it; it is what separates several dies at one office. |
 | `slogan` | no | verbatim | Slogan die text, exactly as struck, lines joined with ` / `. |
 | `machine_id` | no | free text | `Krag`, `Universal`, `Transorma`, coded machine marks. |
 | `diameter_mm` | no | number | Circular strikes. Measure the outer ring. Useful for separating single-ring types. |
@@ -76,12 +76,13 @@ Your interpretation. **Blank beats a guess.** A blank field shows up in Triage a
 |---|---|---|---|
 | `location` | yes | `ENG-LAN-M-04` | Physical filing address. Scheme in `PHYSICAL-SORTING.md` §5. |
 | `photo` | no | `images/MC-00147.jpg` | Repo-relative path. |
+| `xref` | no | `;`-separated ids | Cross-references. A bare id (`MC-00210`) for a link inside this repo — the other stamp on the same cover, the second strike on the same stamp. `repo#id` (`commemoratives#CM-00042`) for a link into a sibling series repo. Written at both ends. |
 | `notes` | no | free text | Everything else. Cross-references, doubts, instructional markings, why you ranked it as you did. |
 
 ## Column order
 
 ```
-id,entered,denom,colour,sg,format,office_text,office,hpo,town,county,postcode_area,region,lat,lon,date_text,date_iso,time_text,cancel_type,cancel_subtype,slogan,machine_id,diameter_mm,strike,legibility,tier,flags,location,photo,notes
+id,entered,denom,colour,sg,format,office_text,office,hpo,town,county,postcode_area,region,lat,lon,date_text,date_iso,time_text,cancel_type,cancel_subtype,slogan,machine_id,diameter_mm,strike,legibility,tier,flags,location,photo,xref,notes
 ```
 
 Do not reorder. `add.html` and `tools/validate.py` both assume it.

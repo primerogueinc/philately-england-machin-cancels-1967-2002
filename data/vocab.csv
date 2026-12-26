@@ -45,7 +45,7 @@ flags,sotn,Socked on the nose,Full centred legible circular strike - rule-derive
 flags,slogan,Slogan die,Rule-derived
 flags,offshore-admin,Offshore administration,Channel Islands or Isle of Man - rule-derived
 flags,forces-or-ship,Forces or ship mail,Rule-derived
-flags,out-of-scope,Outside England,Filter only - rule-derived
+flags,outside-england,Outside England,Attribute not an exclusion - every Machin cancel is in scope whatever the region - rule-derived
 flags,skeleton,Skeleton datestamp,Rule-derived from cancel_type
 flags,tpo,Travelling Post Office,Rule-derived from cancel_type
 flags,paquebot,Paquebot,Rule-derived from cancel_type
@@ -63,5 +63,8 @@ flags,high-value-commercial,High value with commercial strike,Manual - keep on p
 flags,remote-office,Island or remote office,Manual
 flags,ni-troubles,Northern Ireland 1969-1998,Manual
 flags,experimental,Experimental or trial machine,Manual
+flags,cancel-inverted,Strike inverted relative to the stamp,Manual - records how the item was fed or oriented
+flags,mixed-franking,Several denominations under one strike,Manual - the combination evidences a rate
+flags,die-code,Die or counter code at the base of the strike,Manual - letter number or symbol identifying the die
 flags,die-error,Die error,Inverted or transposed or broken type - manual
 flags,suspect,Too good - verify,Manual - possible faked cancel - hands off

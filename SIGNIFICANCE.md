@@ -51,7 +51,7 @@ These fire automatically off the data. You don't need to type the flags.
 |---|---|---|---|
 | `offshore-admin` | `region` is `channel-islands` or `isle-of-man` | 2 | Both ran their own postal administrations from the start of the 1970s. A GB Machin properly cancelled there afterwards is an anomaly — late use, a visitor's mail, or a misread office. |
 | `forces-or-ship` | `region` is `bfpo` or `ship` | 2 | As above under cancel type. |
-| `out-of-scope` | `region` is neither `england` nor `unknown` | 0 | Not significant in itself. A filter, so Scottish, Welsh and Northern Irish strikes can be pulled as their own group rather than diluting the England counts. |
+| `outside-england` | `region` is neither `england` nor `unknown` | 0 | Not significant in itself, and **not an exclusion** — every Machin cancel belongs in the ledger whatever the region. The flag exists so Scottish, Welsh and Northern Irish strikes can be counted as their own group rather than silently diluting the England figures. |
 
 ### Condition-driven
 

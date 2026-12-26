@@ -125,7 +125,7 @@ ENG-LAN-M-04
 
 **Region:** `ENG` `SCT` `WLS` `NIR` `CHI` (Channel Islands) `IOM` `BFP` `SHP` (ship).
 
-**County: Chapman codes.** These are the established standard abbreviations for the historic British counties, already used throughout genealogy and local-history work. Using them rather than inventing a scheme means your filing matches reference literature, indexes and other people's finding aids with no translation step.
+**County: Chapman codes.** These are the established standard abbreviations for the historic British counties, already used throughout genealogy and local-history work. Using them rather than inventing a scheme means your filing matches reference literature, indexes and other people's finding aids with no translation step. The full set — 43 English, 13 Welsh, 33 Scottish, the six of Northern Ireland, and the islands — is in `data/counties.csv`, which the validator checks segment 2 against. The English counties, which carry the bulk:
 
 | | | | | | |
 |---|---|---|---|---|---|
@@ -137,9 +137,12 @@ ENG-LAN-M-04
 | RUT Rutland | SAL Shropshire | SFK Suffolk | SOM Somerset | SRY Surrey | SSX Sussex |
 | STS Staffordshire | WAR Warwickshire | WES Westmorland | WIL Wiltshire | WOR Worcestershire | WRY Yorks West Riding |
 
-Two deliberate departures from Chapman, both flagged so you know they are departures:
+Outside England the same codes apply — `ARL` Argyllshire, `GLA` Glamorgan, `ANT` Antrim, and so on. Every Machin cancel is in scope whatever the region, so these are working codes, not placeholders.
+
+Departures from Chapman, all flagged so you know they are departures:
 
 - **`LDN` for the London postal districts.** Chapman's `LND` means the City of London specifically. The GB postal districts cut across London, Middlesex, Surrey, Kent and Essex, so they cannot sit under any one Chapman county. `LDN` is a pseudo-county for the eight districts, spelled differently from `LND` on purpose so the two are never mistaken for each other in a sort.
+- **`JSY` `GSY` `ALD` `SRK` for the Channel Islands individually.** Chapman has one code for the islands collectively, which is no use as a divider.
 - **Soke of Peterborough folds into `NTH`, Isles of Scilly into `CON`.** Chapman has no separate code for either. The distinction survives in the ledger's `county` field; it does not need its own binder.
 
 **Divider:** the postcode area, straight from `postcode_area` — `M`, `BL`, `WRY`'s `LS`, and so on. Postcode areas are short, nationally unique, already recorded in the ledger, and map closely to the head post offices of this period, so they need no second lookup table. For London, the postal district: `ENG-LDN-SW-02`.
@@ -153,6 +156,8 @@ Some material is deliberately not filed by geography. Those codes have their own
 | Code | Means |
 |---|---|
 | `UNK-03` | Unknown binder, card 3. Office not resolved. |
+| `BFP-02` | Forces mail box, card 2. An FPO or BFPO strike has no county to file under. |
+| `SHP-01` | Ship mail box, card 1. Same reason. |
 | `SIG-00147` | Significant-items card box. **The number is the item's own id**, not a separate sequence — one card, one item, same number, nothing to keep in step. |
 
 A `SIG-` item still has its county and office in the ledger, so it still appears in every geographic count in the front end. The location code describes where the physical object is, not what it is.

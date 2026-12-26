@@ -100,6 +100,7 @@
         <option value="3">3 exceptional / verify</option></select></div>
       <div class="f"><label>flags (manual)</label><input name="flags" placeholder="small-office;die-error"><span class="hint">Semicolon-separated. Rule flags are automatic.</span></div>
       <div class="f"><label>photo</label><input name="photo" placeholder="images/MC-00001.jpg"></div>
+      <div class="f code"><label>xref</label><input name="xref" placeholder="MC-00210;commemoratives#CM-00042"><span class="hint">Semicolon-separated. Record it at both ends.</span></div>
     </div></fieldset>
 
     <fieldset><legend>Notes</legend>
@@ -123,7 +124,7 @@
 var COLUMNS = ['id','entered','denom','colour','sg','format','office_text','office','hpo',
   'town','county','postcode_area','region','lat','lon','date_text','date_iso','time_text',
   'cancel_type','cancel_subtype','slogan','machine_id','diameter_mm','strike','legibility',
-  'tier','flags','location','photo','notes'];
+  'tier','flags','location','photo','xref','notes'];
 
 var REGION_CODE = { england:'ENG', scotland:'SCT', wales:'WLS', 'northern-ireland':'NIR',
   'channel-islands':'CHI', 'isle-of-man':'IOM', bfpo:'BFP', ship:'SHP', unknown:'UNK' };

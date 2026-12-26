@@ -17,7 +17,7 @@ from collections import Counter
 COLUMNS = ['id', 'entered', 'denom', 'colour', 'sg', 'format', 'office_text', 'office', 'hpo',
            'town', 'county', 'postcode_area', 'region', 'lat', 'lon', 'date_text', 'date_iso',
            'time_text', 'cancel_type', 'cancel_subtype', 'slogan', 'machine_id', 'diameter_mm',
-           'strike', 'legibility', 'tier', 'flags', 'location', 'photo', 'notes']
+           'strike', 'legibility', 'tier', 'flags', 'location', 'photo', 'xref', 'notes']
 
 REQUIRED = ['id', 'entered', 'denom', 'format', 'office_text', 'date_text', 'region',
             'cancel_type', 'strike', 'legibility', 'location']
@@ -34,8 +34,9 @@ REGION_CODES = {'ENG', 'SCT', 'WLS', 'NIR', 'CHI', 'IOM', 'BFP', 'SHP', 'UNK'}
 
 ID_RE = re.compile(r'^[A-Z]{2,8}-\d{5}$')
 GEO_LOC_RE = re.compile(r'^([A-Z]{3})-([A-Z]{3})-([A-Z]{1,2})-(\d{2})$')
-UNK_LOC_RE = re.compile(r'^UNK-\d{2}$')
+UNK_LOC_RE = re.compile(r'^(?:UNK|BFP|SHP)-\d{2}$')
 SIG_LOC_RE = re.compile(r'^SIG-(\d{5})$')
+XREF_RE = re.compile(r'^(?:[A-Za-z0-9._-]+#)?[A-Z]{2,8}-\d{5}$')
 
 
 def load_vocab():
@@ -88,7 +89,7 @@ def check_location(value, county_codes):
         return errs, warns
     m = GEO_LOC_RE.fullmatch(value)
     if not m:
-        errs.append('location %r does not match REG-CTY-AREA-NN, UNK-NN or SIG-NNNNN' % value)
+        errs.append('location %r does not match REG-CTY-AREA-NN, UNK-NN, BFP-NN, SHP-NN or SIG-NNNNN' % value)
         return errs, warns
     region, county, _area, _card = m.groups()
     if region not in REGION_CODES:
@@ -183,6 +184,13 @@ def main():
         for token in [t.strip() for t in get('flags').split(';') if t.strip()]:
             if 'flags' in allowed and token not in allowed['flags']:
                 warnings.append((where, 'flag %r is not listed in data/vocab.csv' % token))
+
+        for token in [t.strip() for t in get('xref').split(';') if t.strip()]:
+            if not XREF_RE.fullmatch(token):
+                errors.append((where, 'xref %r must be an id (MC-00210) or repo#id '
+                                      '(commemoratives#CM-00042)' % token))
+            elif '#' not in token and token == get('id'):
+                errors.append((where, 'xref points at its own row'))
 
         if get('photo') and not os.path.exists(os.path.join(ROOT, get('photo'))):
             warnings.append((where, 'photo not found on disk: %s' % get('photo')))
