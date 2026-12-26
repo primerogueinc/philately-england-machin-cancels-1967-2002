@@ -63,6 +63,7 @@ flags,high-value-commercial,High value with commercial strike,Manual - keep on p
 flags,remote-office,Island or remote office,Manual
 flags,ni-troubles,Northern Ireland 1969-1998,Manual
 flags,experimental,Experimental or trial machine,Manual
+flags,verify-on-photo,Open question a photograph will settle,Manual - set at entry and cleared when the photo resolves it
 flags,cancel-inverted,Strike inverted relative to the stamp,Manual - records how the item was fed or oriented
 flags,mixed-franking,Several denominations under one strike,Manual - the combination evidences a rate
 flags,die-code,Die or counter code at the base of the strike,Manual - letter number or symbol identifying the die

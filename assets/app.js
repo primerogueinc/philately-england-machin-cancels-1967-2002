@@ -392,6 +392,12 @@ function renderTriage() {
     [['id', 'ID'], ['office', 'Office'], ['date_iso', 'Date'], ['format', 'Format'], ['location', 'Location']],
     'All significant items photographed.');
 
+  triageGroup(host, 'Waiting on a photograph',
+    'Flagged verify-on-photo: an open question the image will settle \u2014 a measurement, an inscription, an arrangement, a doubtful reading. Work this list when photographs land, then clear the flag. The open question itself is in notes.',
+    rows.filter(function (r) { return r._flags.indexOf('verify-on-photo') !== -1; }),
+    [['id', 'ID'], ['office', 'Office'], ['date_iso', 'Date'], ['cancel_type', 'Type'], ['photo', 'Photo'], ['location', 'Location']],
+    'Nothing waiting on a photograph.');
+
   triageGroup(host, 'Soak risk',
     'Cancel types whose strike normally runs off the stamp onto the envelope, recorded as off-paper. Either the format is wrong, or the context is already gone. Check before any further soaking of similar material.',
     rows.filter(function (r) {
