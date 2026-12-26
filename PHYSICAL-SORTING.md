@@ -63,29 +63,45 @@ A tray or box lid divided into compartments, one per county currently in play, p
 
 ### Station 4 — Storage
 
-Two physically separate systems, because bulk and significant material have opposite requirements.
+**The collection is on paper.** That decides the furniture, and it rules out the obvious answer. Stockcards with clear strips are built to the dimensions of a stamp; a piece carries 5 mm of margin on every side at minimum, often much more, and will not sit in a Hagner strip without trimming it down to something that is no longer a piece. Binders are the right answer for soaked material. They are the wrong answer for this.
 
-**Bulk (tiers 0–1): stockcards in ring binders.**
+**Pieces go in boxes, upright, behind rigid dividers.** This is ordinary postal-history practice and it keeps the one virtue that matters: insertion. A box with dividers takes a new item at any point in the sequence without disturbing anything either side of it, which is the same reason binders beat bound stockbooks for loose stamps.
 
-Hagner-type or Vario-type stockcards — black card with clear strips — in D-ring binders, with a rigid divider per postcode area.
+Two systems, as before, and the split is unchanged — only the containers differ:
 
-Stockcards in binders, rather than bound stockbooks, because **insertion is the dominant operation.** You will be adding items to the middle of a sequence for years. A bound stockbook forces you to shuffle every stamp downstream of the insertion point every time, which is both maddening and how stamps get damaged. A binder lets you drop a card in where it belongs and re-sequence by moving cards, not stamps.
+**Bulk (tiers 0–1): a card-index or cover box, dividers per postcode area.**
 
-One binder per county, or per county group for the thin ones. Write the office name on the card edge in pencil.
+Archival card boxes, items standing upright, rigid divider per divider-segment of the location code. Keep them snug but not compressed: overpacked and you press the strikes flat, underpacked and everything slumps and curls. A filler block at the back solves both.
 
-**Significant (tiers 2–3): individual 102 cards in a card file box.**
+**Significant (tiers 2–3): individual 102 cards or cover sleeves, separate box.**
 
-One item per card, the id on the card, in a lidded card box or shallow drawer. Separated from bulk so a tier-3 item is never handled during routine filing, never shuffled, and never soaked by accident in a later session.
+One item per card or sleeve, `SIG-<id>`, lidded box or shallow drawer. Separated from bulk so a tier-3 item is never handled during routine filing and never soaked by accident in a later session.
+
+#### Trimming
+
+A piece has to be a workable size to file, and most of this material can be trimmed to something uniform. The rule is a floor, not a target:
+
+**Never closer than 5 mm to the stamp, and never closer than 5 mm to any marking** — the strike, a second handstamp, a backstamp, manuscript, a label, a seal. Trim to the smallest size that satisfies both, and keep one size for single-stamp pieces so they file squarely.
+
+**Do not trim at all:**
+
+- Anything tier 2–3.
+- Anything with a second marking, because the spatial relationship between the two marks is itself evidence.
+- Anything where you cannot yet tell what else is on the paper. Trim is irreversible; reading is not.
+
+Trim once, at filing, after the item is logged and photographed — never during reading.
 
 ### Before the binders arrive
 
 Station 4 assumes stockcards, binders and a card box you may not have yet. Until they turn up, glassine envelopes are the correct interim material — the risk is never the glassine, it is what you put in it together.
 
-**Split by acid source, not by convenience.** Three envelopes minimum:
+**Split by acid source, not by convenience.** With everything on paper there is no clean "loose stamps" envelope to separate out, so the split is by paper type — the paper is the aggressor and some of it is much worse than the rest:
 
-1. **Off-paper stamps.** Loose, no acid source, safe in bulk.
-2. **On-paper pieces.** Envelope and wrapper paper of this period is acidic, and brown kraft especially so — unbleached and lignin-rich. Over months it migrates into whatever it touches. Pieces never share an envelope with loose stamps.
+1. **Brown kraft.** Unbleached and lignin-rich, the most acidic thing in the collection, and it migrates into whatever it touches over months. Kraft goes on its own and shares with nothing.
+2. **White and manila envelope paper.** Acidic too, but far less aggressive. Safe in bulk together.
 3. **Anything already logged.** An item with an id has a ledger row pointing at it. Lose track of which object that row describes and the row becomes fiction. Logged items stay findable, and tier 2+ items get their own envelope each.
+
+Interleaving with acid-free card between kraft and anything else buys you time if you are short of envelopes. It is a stopgap, not a fix.
 
 **Pencil the glassine, not just the contents.** Source, date, and the id range if logged. A labelled envelope keeps provenance for free; an unlabelled one destroys it the moment two get stacked.
 
@@ -95,11 +111,17 @@ Station 4 assumes stockcards, binders and a card box you may not have yet. Until
 - **Don't let them slide.** Loose stamps shifting against each other in a part-empty envelope abrade perfs and smear soft cancels. Fill it or fold it down.
 - **Don't stack under weight.** Flat under a pile is how a crisp strike becomes a flat one.
 
-Glassine is fine for weeks or months. It is not the system — it has no insertion order, so the moment you can see duplicates piling up from one office, you have outgrown it.
+Glassine is fine for weeks or months. It is not the system — it has no insertion order, so the moment you can see duplicates piling up from one office, you have outgrown it. What replaces it is a divided box, not a binder; see Station 4.
 
 ## 4. Soaking — read this before you soak anything
 
-Four rules, in order of how much they will cost you if ignored.
+**Standing instruction while the collection is on paper: nothing gets soaked yet.**
+
+Not a rule about technique, a rule about sequence. Soaking is irreversible, and every fact that decides whether a given item should be soaked — the cancel type, whether the strike runs onto the paper, whether a second marking is present, what tier it lands in — comes out of *reading* it. Read first, log, photograph, then decide. Deferring an irreversible decision costs nothing; taking it early costs the item.
+
+In practice that means the backlog stays on paper for as long as entry takes, which is fine. On-paper is a safe resting state. A soaked stamp whose context is gone is not recoverable by any amount of later work.
+
+When you do start soaking, four rules, in order of how much they will cost you if ignored.
 
 **1. If the strike runs off the stamp onto the envelope, do not soak it. Ever.** The part of the cancel on the paper is part of the cancel. Soaking destroys the inscription, the date, or the whole context, and it is not recoverable. Cut generously on piece — at least 5 mm of paper all round — and file it as `on-piece`. This applies absolutely to anything with a second marking (instructional, registered, postage due), any TPO, FPO or paquebot inscription, any skeleton, and every high-value Machin.
 
