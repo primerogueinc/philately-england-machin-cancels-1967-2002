@@ -113,25 +113,18 @@ Interleaving with acid-free card between kraft and anything else buys you time i
 
 Glassine is fine for weeks or months. It is not the system — it has no insertion order, so the moment you can see duplicates piling up from one office, you have outgrown it. What replaces it is a divided box, not a binder; see Station 4.
 
-## 4. Soaking — read this before you soak anything
+## 4. Soaking
 
-**Standing instruction while the collection is on paper: nothing gets soaked yet.**
+**Standing decision: nothing in this collection gets soaked.** Everything stays on paper.
 
-Not a rule about technique, a rule about sequence. Soaking is irreversible, and every fact that decides whether a given item should be soaked — the cancel type, whether the strike runs onto the paper, whether a second marking is present, what tier it lands in — comes out of *reading* it. Read first, log, photograph, then decide. Deferring an irreversible decision costs nothing; taking it early costs the item.
+That makes this a postal history collection rather than a stamp collection, which is the right call for a cancel project and worth being explicit about: the strike, the franking, the paper and any second marking stay together as one object. It also lines the physical practice up with `SIGNIFICANCE.md`, which ranks the postal event rather than the stamp. Nothing here ranks a Machin.
 
-In practice that means the backlog stays on paper for as long as entry takes, which is fine. On-paper is a safe resting state. A soaked stamp whose context is gone is not recoverable by any amount of later work.
+Two consequences that matter more than the soaking advice it replaces:
 
-When you do start soaking, four rules, in order of how much they will cost you if ignored.
+- **Trimming is now the only irreversible step in the whole workflow.** See Station 4. The 5 mm floors and the never-trim list are the rules that carry the weight here.
+- **Acid management is permanent, not transitional.** A collection that stays on paper carries its own acid source forever. Brown kraft isolated, acid-free interleaving between kraft and anything else as standing practice rather than a stopgap, and humidity watched. See §7.
 
-**1. If the strike runs off the stamp onto the envelope, do not soak it. Ever.** The part of the cancel on the paper is part of the cancel. Soaking destroys the inscription, the date, or the whole context, and it is not recoverable. Cut generously on piece — at least 5 mm of paper all round — and file it as `on-piece`. This applies absolutely to anything with a second marking (instructional, registered, postage due), any TPO, FPO or paquebot inscription, any skeleton, and every high-value Machin.
-
-**2. Photograph first.** Every item, before water. The photograph is the only version of the cancel that survives a soaking error.
-
-**3. Cool water, never hot.** Phosphor bands on Machins are damaged by heat, and once they are gone so is your ability to identify the printing. Cool water, patience, separate changes of water.
-
-**4. Soak colours separately.** Several GB inks of this period are fugitive and will bleed into a bath and stain everything in it — the magentas and reds in particular. Soak reds alone, in their own water, and watch them. If the water tints, pull everything immediately.
-
-Dry face-up between clean blotting paper under moderate weight. Never on newsprint.
+Kept for reference, should a bulk or kiloware lot ever arrive on different terms: cool water never hot, because heat destroys the phosphor bands that identify a printing; reds and magentas soaked alone, because several GB inks of this period are fugitive and will stain a whole bath; never soak a strike that runs off the stamp onto the paper, because the part on the paper is part of the cancel; and photograph before water, always.
 
 ## 5. The coding system
 
