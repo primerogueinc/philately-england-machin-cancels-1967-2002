@@ -77,6 +77,26 @@ One binder per county, or per county group for the thin ones. Write the office n
 
 One item per card, the id on the card, in a lidded card box or shallow drawer. Separated from bulk so a tier-3 item is never handled during routine filing, never shuffled, and never soaked by accident in a later session.
 
+### Before the binders arrive
+
+Station 4 assumes stockcards, binders and a card box you may not have yet. Until they turn up, glassine envelopes are the correct interim material — the risk is never the glassine, it is what you put in it together.
+
+**Split by acid source, not by convenience.** Three envelopes minimum:
+
+1. **Off-paper stamps.** Loose, no acid source, safe in bulk.
+2. **On-paper pieces.** Envelope and wrapper paper of this period is acidic, and brown kraft especially so — unbleached and lignin-rich. Over months it migrates into whatever it touches. Pieces never share an envelope with loose stamps.
+3. **Anything already logged.** An item with an id has a ledger row pointing at it. Lose track of which object that row describes and the row becomes fiction. Logged items stay findable, and tier 2+ items get their own envelope each.
+
+**Pencil the glassine, not just the contents.** Source, date, and the id range if logged. A labelled envelope keeps provenance for free; an unlabelled one destroys it the moment two get stacked.
+
+**Three things that spoil an interim glassine:**
+
+- **Fully dry before it goes in.** Anything soaked in the last day cockles and offsets inside a closed envelope. 24 hours under weight first.
+- **Don't let them slide.** Loose stamps shifting against each other in a part-empty envelope abrade perfs and smear soft cancels. Fill it or fold it down.
+- **Don't stack under weight.** Flat under a pile is how a crisp strike becomes a flat one.
+
+Glassine is fine for weeks or months. It is not the system — it has no insertion order, so the moment you can see duplicates piling up from one office, you have outgrown it.
+
 ## 4. Soaking — read this before you soak anything
 
 Four rules, in order of how much they will cost you if ignored.
